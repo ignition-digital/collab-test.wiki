@@ -1,4 +1,4 @@
-## Links
+## Contents
 
 - [Official Documentation][mkdocs]
 - [Latest Release Notes][release-notes]

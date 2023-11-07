@@ -1,4 +1,4 @@
-## Links
+# Links
 
 - [Official Documentation][home]
 - [Latest Release Notes][release-notes]
